@@ -2,6 +2,7 @@
 .env
 .env.local
 .env.development
+venv/
 
 # dependencies
 node_modules/   
